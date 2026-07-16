@@ -1,0 +1,14 @@
+﻿Variable Name,Variable Label
+allons3,Dichotomous Variable of Civil Conflict onset
+ncivwar,Conflict in Neighbor
+confbord,Conflict at Border
+rpc,Relative Political Capacity (State Capacity)
+ncivwar_rpc,State Capacity *Conflict in Neighbor
+confbord_rpc,State Capacity *Conflict at Border
+neighlgdp,Neighborhood GDP (logged)
+polity2l,Polity Values (logged)
+polity2sq,Polity Values (squared)
+lgdp96l,GDP Per Capita (logged)
+lnpop,Popualtion (logged)
+postcoldw,Dichotomous Variable of years Post-Cold War
+peaceall,Years of peace between conflicts

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<style>body{background-color:white;}</style>
+<script src="lib/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="lib/bootstrap-3.3.5/css/cosmo.min.css" rel="stylesheet" />
+<script src="lib/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="lib/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="lib/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="lib/kePrint-0.0.1/kePrint.js"></script>
+<link href="lib/lightable-0.0.1/lightable.css" rel="stylesheet" />
+
+</head>
+<body>
+<table class=" lightable-classic-2 lightable-hover" style='font-family: "Arial Narrow", "Source Sans Pro", sans-serif; width: auto !important; '>
+ <thead>
+  <tr>
+   <th style="text-align:left;font-weight: bold;">   </th>
+   <th style="text-align:right;font-weight: bold;"> Obs. </th>
+   <th style="text-align:right;font-weight: bold;"> Mean </th>
+   <th style="text-align:right;font-weight: bold;"> Standard Deviation </th>
+   <th style="text-align:right;font-weight: bold;"> Min </th>
+   <th style="text-align:right;font-weight: bold;"> Max </th>
+  </tr>
+ </thead>
+<tbody>
+  <tr>
+   <td style="text-align:left;"> Conflict Onset </td>
+   <td style="text-align:right;"> 6591 </td>
+   <td style="text-align:right;"> 0.0326202 </td>
+   <td style="text-align:right;"> 0.1776540 </td>
+   <td style="text-align:right;"> 0.000000 </td>
+   <td style="text-align:right;"> 1.000000 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Conflict in Neighbor </td>
+   <td style="text-align:right;"> 6591 </td>
+   <td style="text-align:right;"> 0.4017600 </td>
+   <td style="text-align:right;"> 0.4902911 </td>
+   <td style="text-align:right;"> 0.000000 </td>
+   <td style="text-align:right;"> 1.000000 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Conflict at Border </td>
+   <td style="text-align:right;"> 6591 </td>
+   <td style="text-align:right;"> 0.3395539 </td>
+   <td style="text-align:right;"> 0.4735938 </td>
+   <td style="text-align:right;"> 0.000000 </td>
+   <td style="text-align:right;"> 1.000000 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> State Capacity </td>
+   <td style="text-align:right;"> 4715 </td>
+   <td style="text-align:right;"> 0.9849575 </td>
+   <td style="text-align:right;"> 0.5126738 </td>
+   <td style="text-align:right;"> 0.006945 </td>
+   <td style="text-align:right;"> 6.947893 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Neighborhood GDP (ln) </td>
+   <td style="text-align:right;"> 6591 </td>
+   <td style="text-align:right;"> 8.0461510 </td>
+   <td style="text-align:right;"> 0.8454059 </td>
+   <td style="text-align:right;"> 5.763670 </td>
+   <td style="text-align:right;"> 10.330600 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Democracy </td>
+   <td style="text-align:right;"> 6591 </td>
+   <td style="text-align:right;"> -0.4245183 </td>
+   <td style="text-align:right;"> 7.4969311 </td>
+   <td style="text-align:right;"> -10.000000 </td>
+   <td style="text-align:right;"> 10.000000 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Democracy squared </td>
+   <td style="text-align:right;"> 6591 </td>
+   <td style="text-align:right;"> 56.3756638 </td>
+   <td style="text-align:right;"> 31.9511336 </td>
+   <td style="text-align:right;"> 0.000000 </td>
+   <td style="text-align:right;"> 100.000000 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> GDP per capita (ln) </td>
+   <td style="text-align:right;"> 6591 </td>
+   <td style="text-align:right;"> 8.0927895 </td>
+   <td style="text-align:right;"> 1.0353082 </td>
+   <td style="text-align:right;"> 5.639280 </td>
+   <td style="text-align:right;"> 10.737800 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Population size (ln) </td>
+   <td style="text-align:right;"> 6591 </td>
+   <td style="text-align:right;"> 9.0447231 </td>
+   <td style="text-align:right;"> 1.4842431 </td>
+   <td style="text-align:right;"> 5.327880 </td>
+   <td style="text-align:right;"> 14.056800 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Post-Cold War </td>
+   <td style="text-align:right;"> 6591 </td>
+   <td style="text-align:right;"> 0.3031406 </td>
+   <td style="text-align:right;"> 0.4596504 </td>
+   <td style="text-align:right;"> 0.000000 </td>
+   <td style="text-align:right;"> 1.000000 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Peace Years </td>
+   <td style="text-align:right;"> 6591 </td>
+   <td style="text-align:right;"> 14.9846761 </td>
+   <td style="text-align:right;"> 14.1859291 </td>
+   <td style="text-align:right;"> 0.000000 </td>
+   <td style="text-align:right;"> 55.000000 </td>
+  </tr>
+</tbody>
+</table> <script type="text/x-mathjax-config">MathJax.Hub.Config({tex2jax: {inlineMath: [["$","$"]]}})</script><script async src="https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+</body>
+</html>

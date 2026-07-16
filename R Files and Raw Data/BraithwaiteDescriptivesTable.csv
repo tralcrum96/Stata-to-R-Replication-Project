@@ -1,0 +1,12 @@
+﻿Variable,Obs,Mean,Std. Dev.,Range,Operationallization,Source
+Conflict Onset,5794,0.034,0.18,0 or 1,Dichotomous variable coded 1 for country-years in which the country in question experiences a new civil conflict onset,PRIO/UCDP Http://www.prio.no/CSCW/Datasets/Armed-Conflict/
+Conflict in Neighbor,5794,0.431,0.495,0 or 1,Dichotomous variable coded 1 if at least one neighbor  experienced a civil conflict in the previous period,Buhaug & Gates (2008)
+Conflict at Border,5794,0.36,0.48,0 or 1,Dichotomous variable coded 1 if a neighboring conflict abutts the country's political boundary,Buhaug & Gates (2008)
+State Capacity,4715,0.985,0.513,0.007 to 6.95,Continuous variable measuring the Government's ability to extract resources,Arbetman & Johnson (2008)
+Neighborhood GDP (ln),5794,8.077,0.864,6.25 to 10.33,Natural logarithm of the average income of each of the country's neighbors,Buhaug & Gates (2008)
+Democracy,5794,-0.469,7.503,-10 to 10,Index characterizing the country's political institutions from autocracy (-10) to democracy (10),"""Polity Index"": Gurr, Jaggers, & Moore (1989)"
+Democracy squared,5794,56.508,31.54,0 to 100,Democracy*Democracy,"""Polity Index"": Gurr, Jaggers, & Moore (1989)"
+GDP per capita (ln),5794,8.123,1.057,5.64 to 10.74,Natural logarithm of the average income within the country,Gleditsch (2002b)
+Population size (ln),5794,9.028,1.499,5.33 to 14.06,Natural logarithm of the total population of the country,"Correlates of War (COW) Project: Singer, Bremer, & Stuckey (1972)"
+Post-Cold War,5794,0.345,0.475,0 or 1,Dichotomous variable coded 1 for the years 1990-2001,Coded by Author
+Peace Years,5794,16.136,14.696,0 to 55,"Count of the number of years since 1960 or since the country last experienced a civil conflict, whichever is shortest",Buhaug & Gates (2008)

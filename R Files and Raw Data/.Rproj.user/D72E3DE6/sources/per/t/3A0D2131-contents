@@ -1,0 +1,197 @@
+---
+title: "Replication Project 685 (with Code)"
+author: "Travis Crum"
+date: "4/10/2021"
+output:
+  html_document: default
+  pdf_document: default
+  word_document: default
+  always_allow_html: TRUE
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r, include=FALSE}
+library(ggplot2)
+library(tidyverse)
+library(ggeffects)
+library(broom)
+library(knitr)
+library(psych)
+library(mfx)
+library(kableExtra)
+library(dplyr)
+library(jtools)
+library(yaml)
+```
+
+```{r, include=FALSE}
+BraithwaiteData <- read_csv("BraithwaiteData.csv")
+KSGData <- read_csv("hb_ksg_replication.csv")
+ArmedConflictMainTable <- read_csv("ArmedConflictMainTable.csv")
+BG2008Data <- read_csv("B&G2008Data.csv")
+descriptivestable <- read_csv("BraithwaiteDescriptivesTable.csv")
+```
+
+# My Data
+```{r}
+CrumReplication <- BraithwaiteData %>%
+ dplyr::select(allons3, ncivwar, confbord, rpc, ncivwar_rpc, confbord_rpc, neighlgdp, polity2l, polity2sq, lgdp96l, lnpop, postcoldw, peaceall, year) %>%
+  filter(year >1959)
+```
+# Variable Labels
+#### Below are the variable labels that correspond to the variables in the above dataset.
+```{r, echo=FALSE, warning=FALSE, message=FALSE}
+Variable_Labels <- read_csv("Variable Labels.csv")
+
+kable(Variable_Labels) %>%
+  kable_classic(full_width=F, position="left") %>%
+  row_spec(0, bold = T)
+```
+#### Below are my recreations of the 6 Probit models used in Braithwaite's paper.
+# Model 1
+```{r, warning=FALSE, message=FALSE}
+Probit1 <- glm(formula = allons3~ncivwar + neighlgdp + polity2l + polity2sq + lgdp96l + lnpop + postcoldw + peaceall, data=CrumReplication, family=binomial(link="probit"))
+
+
+```
+
+```{r, warning=FALSE, echo=FALSE}
+tidy(Probit1$coefficients) %>%
+  kable(caption = "Model 1", digits = 3) %>%
+  kable_classic(full_width=F, position="left") %>%
+  row_spec(0, bold = T)
+```
+
+# Model 2
+```{r, warning=FALSE, message=FALSE}
+Probit2 <- glm(formula = allons3~ncivwar + rpc + neighlgdp + polity2l + polity2sq + lgdp96l + lnpop + postcoldw + peaceall, data=CrumReplication, family=binomial(link="probit"))
+```
+
+```{r, warning=FALSE, echo=FALSE}
+tidy(Probit2$coefficients) %>%
+  kable(caption = "Model 1", digits = 3) %>%
+  kable_classic(full_width=F, position="left") %>%
+  row_spec(0, bold = T)
+```
+
+
+# Model 3
+```{r, warning=FALSE, message=FALSE}
+Probit3 <- glm(formula = allons3~ncivwar + rpc + ncivwar_rpc + neighlgdp + polity2l + polity2sq + lgdp96l + lnpop + postcoldw + peaceall, data=CrumReplication, family=binomial(link="probit"))
+```
+
+```{r, warning=FALSE, echo=FALSE}
+tidy(Probit3$coefficients) %>%
+  kable(caption = "Model 1", digits = 3) %>%
+  kable_classic(full_width=F, position="left") %>%
+  row_spec(0, bold = T)
+```
+# Model 4
+```{r, warning=FALSE, message=FALSE}
+Probit4 <- glm(formula = allons3~confbord + neighlgdp + polity2l + polity2sq + lgdp96l + lnpop + postcoldw + peaceall, data=CrumReplication, family=binomial(link="probit"))
+```
+
+```{r, warning=FALSE, echo=FALSE}
+tidy(Probit4$coefficients) %>%
+  kable(caption = "Model 1", digits = 3) %>%
+  kable_classic(full_width=F, position="left") %>%
+  row_spec(0, bold = T)
+```
+
+# Model 5
+```{r, warning=FALSE, message=FALSE}
+Probit5 <- glm(formula = allons3~confbord + rpc + neighlgdp + polity2l + polity2sq + lgdp96l + lnpop + postcoldw + peaceall, data=CrumReplication, family=binomial(link="probit"))
+```
+
+```{r, warning=FALSE, echo=FALSE}
+tidy(Probit5$coefficients) %>%
+  kable(caption = "Model 1", digits = 3) %>%
+  kable_classic(full_width=F, position="left") %>%
+  row_spec(0, bold = T)
+```
+
+# Model 6
+```{r, warning=FALSE, message=FALSE}
+Probit6 <- glm(formula = allons3~confbord + rpc + confbord_rpc + neighlgdp + polity2l + polity2sq + lgdp96l + lnpop + postcoldw + peaceall, data=CrumReplication, family=binomial(link="probit"))
+```
+
+```{r, warning=FALSE, echo=FALSE}
+tidy(Probit6$coefficients) %>%
+  kable(caption = "Model 1", digits = 3) %>%
+  kable_classic(full_width=F, position="left") %>%
+  row_spec(0, bold = T)
+```
+
+```{r, include=FALSE, warning=FALSE, echo=FALSE, message=FALSE}
+CrumTable <- read_csv("CrumTable.csv", col_types = cols(X1 = col_skip()), na = "empty")
+
+BraithwaiteBetterTable <- read_csv("BraithwaiteBetterTable.csv", 
+    col_types = cols(X1 = col_skip()), na = "empty")
+```
+
+
+```{r, include=FALSE, warning=FALSE, echo=FALSE, message=FALSE}
+#Building Descriptive Table
+
+CrumDescriptiveData <- BraithwaiteData %>%
+ dplyr::select(allons3, ncivwar, confbord, rpc, neighlgdp, polity2l, polity2sq, lgdp96l, lnpop, postcoldw, peaceall)
+
+CrumDDRenamed <-CrumDescriptiveData %>%
+  rename(
+    "Conflict Onset" = allons3,
+    "Conflict in Neighbor" = ncivwar,
+    "Conflict at Border" = confbord,
+    "State Capacity" = rpc,
+    "Neighborhood GDP (ln)" = neighlgdp,
+    "Democracy" = polity2l,
+    "Democracy squared" = polity2sq,
+    "GDP per capita (ln)" = lgdp96l,
+    "Population size (ln)" = lnpop,
+    "Post-Cold War"= postcoldw,
+    "Peace Years" = peaceall
+  )
+
+CrumDescriptives <- describe(CrumDDRenamed, fast=TRUE)
+
+CrumBetterDescriptives <- CrumDescriptives %>%
+  dplyr::select(-1, -7,-8) %>%
+  rename(
+    Obs. = n,
+    "Mean" = mean,
+    "Standard Deviation" = sd,
+    Min = min,
+    Max = max,
+  )
+
+  
+```
+
+
+# Tables
+```{r message=FALSE, warning=FALSE, echo=FALSE}
+
+descriptivestable %>%
+  kbl() %>%
+  kable_classic_2(c("hover"),full_width = F, position = "left") %>%
+  row_spec(0, bold = T)
+
+CrumBetterDescriptives  %>%
+  kbl() %>%
+  kable_classic_2(c("hover"),full_width = F, position = "left") %>%
+  row_spec(0, bold = T)
+
+BraithwaiteBetterTable %>%
+  kbl() %>%
+  kable_classic_2(c("hover"),full_width = F, position = "left") %>%
+  row_spec(0, bold = T)
+
+CrumTable %>%
+  kbl() %>%
+  kable_classic_2(c("hover"),full_width = F, position = "left") %>%
+  row_spec(0, bold = T)
+```
+
+

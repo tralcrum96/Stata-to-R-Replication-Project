@@ -1,0 +1,48 @@
+"0","BraithwaiteData <- read_csv(""BraithwaiteData.csv"")"
+"2","New names:"
+"2","[1mRows: [22m[34m6591[39m [1mColumns: [22m[34m54[39m"
+"2","[36m--[39m [1mColumn specification[22m [36m---------------------------------------------------------------------------------------------------------------------[39m
+[1mDelimiter:[22m "",""
+[31mchr[39m  (2): abbrev, abborigin
+[32mdbl[39m (52): ...1, ccode, year, origin, allons3, allinc3, peaceall, mons3, terrinc3, govinc3, ncivwar, ncivwar2, nterr, confbord, neighall, ..."
+"2","
+[36mi[39m Use `spec()` to retrieve the full column specification for this data.
+[36mi[39m Specify the column types or set `show_col_types = FALSE` to quiet this message."
+"0","KSGData <- read_csv(""hb_ksg_replication.csv"")"
+"2","New names:"
+"2","[1mRows: [22m[34m6591[39m [1mColumns: [22m[34m44[39m"
+"2","[36m--[39m [1mColumn specification[22m [36m---------------------------------------------------------------------------------------------------------------------[39m
+[1mDelimiter:[22m "",""
+[31mchr[39m  (2): abbrev, abborigin
+[32mdbl[39m (42): ...1, ccode, year, origin, allons3, allinc3, peaceall, mons3, terrinc3, govinc3, ncivwar, ncivwar2, nterr, confbord, neighall, ..."
+"2","
+[36mi[39m Use `spec()` to retrieve the full column specification for this data.
+[36mi[39m Specify the column types or set `show_col_types = FALSE` to quiet this message."
+"0","ArmedConflictMainTable <- read_csv(""ArmedConflictMainTable.csv"")"
+"2","[1mRows: [22m[34m1776[39m [1mColumns: [22m[34m23[39m"
+"2","[36m--[39m [1mColumn specification[22m [36m---------------------------------------------------------------------------------------------------------------------[39m
+[1mDelimiter:[22m "",""
+[31mchr[39m  (7): Location, Side_A, Side_B, Territory, Startdate, Startdate2, COW_B
+[32mdbl[39m (14): Primkey, ID, SubID, Incompatibility, YEAR, Intensity, Type, Startprecision, Startprecision2, Region, Lat, Lon, Radius, Version"
+"2","
+[36mi[39m Use `spec()` to retrieve the full column specification for this data.
+[36mi[39m Specify the column types or set `show_col_types = FALSE` to quiet this message."
+"0","BG2008Data <- read_csv(""B&G2008Data.csv"")"
+"2","New names:"
+"2","[1mRows: [22m[34m6591[39m [1mColumns: [22m[34m44[39m"
+"2","[36m--[39m [1mColumn specification[22m [36m---------------------------------------------------------------------------------------------------------------------[39m
+[1mDelimiter:[22m "",""
+[31mchr[39m  (2): abbrev, abborigin
+[32mdbl[39m (42): ...1, ccode, year, origin, allons3, allinc3, peaceall, mons3, terrinc3, govinc3, ncivwar, ncivwar2, nterr, confbord, neighall, ..."
+"2","
+[36mi[39m Use `spec()` to retrieve the full column specification for this data.
+[36mi[39m Specify the column types or set `show_col_types = FALSE` to quiet this message."
+"0","descriptivestable <- read_csv(""BraithwaiteDescriptivesTable.csv"")"
+"2","[1mRows: [22m[34m11[39m [1mColumns: [22m[34m7[39m"
+"2","[36m--[39m [1mColumn specification[22m [36m---------------------------------------------------------------------------------------------------------------------[39m
+[1mDelimiter:[22m "",""
+[31mchr[39m (4): Variable, Range, Operationallization, Source
+[32mdbl[39m (3): Obs, Mean, Std. Dev."
+"2","
+[36mi[39m Use `spec()` to retrieve the full column specification for this data.
+[36mi[39m Specify the column types or set `show_col_types = FALSE` to quiet this message."

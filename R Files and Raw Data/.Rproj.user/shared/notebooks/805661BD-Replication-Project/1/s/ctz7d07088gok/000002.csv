@@ -1,0 +1,4 @@
+"0","tidy(Probit6$coefficients) %>%"
+"0","  kable(caption = ""Model 1"", digits = 3) %>%"
+"0","  kable_classic(full_width=F, position=""left"") %>%"
+"0","  row_spec(0, bold = T)"

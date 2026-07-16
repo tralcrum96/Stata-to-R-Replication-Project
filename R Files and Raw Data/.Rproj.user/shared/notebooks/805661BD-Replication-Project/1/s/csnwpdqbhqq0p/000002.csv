@@ -1,0 +1,3 @@
+"0","CrumReplication <- BraithwaiteData %>%"
+"0"," dplyr::select(allons3, ncivwar, confbord, rpc, ncivwar_rpc, confbord_rpc, neighlgdp, polity2l, polity2sq, lgdp96l, lnpop, postcoldw, peaceall, year) %>%"
+"0","  filter(year >1959)"

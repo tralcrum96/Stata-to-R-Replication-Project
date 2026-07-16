@@ -1,0 +1,4 @@
+"0","CrumTable <- read_csv(""CrumTable.csv"", col_types = cols(X1 = col_skip()), na = ""empty"")"
+"0",""
+"0","BraithwaiteBetterTable <- read_csv(""BraithwaiteBetterTable.csv"", "
+"0","    col_types = cols(X1 = col_skip()), na = ""empty"")"

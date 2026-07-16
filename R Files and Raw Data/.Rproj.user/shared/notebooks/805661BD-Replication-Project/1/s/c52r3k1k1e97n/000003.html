@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<style>body{background-color:white;}</style>
+<script src="lib/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="lib/bootstrap-3.3.5/css/cosmo.min.css" rel="stylesheet" />
+<script src="lib/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="lib/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="lib/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="lib/kePrint-0.0.1/kePrint.js"></script>
+<link href="lib/lightable-0.0.1/lightable.css" rel="stylesheet" />
+
+</head>
+<body>
+<table class=" lightable-classic-2 lightable-hover" style='font-family: "Arial Narrow", "Source Sans Pro", sans-serif; width: auto !important; '>
+ <thead>
+  <tr>
+   <th style="text-align:left;font-weight: bold;"> Variable </th>
+   <th style="text-align:right;font-weight: bold;"> Obs </th>
+   <th style="text-align:right;font-weight: bold;"> Mean </th>
+   <th style="text-align:right;font-weight: bold;"> Std. Dev. </th>
+   <th style="text-align:left;font-weight: bold;"> Range </th>
+   <th style="text-align:left;font-weight: bold;"> Operationallization </th>
+   <th style="text-align:left;font-weight: bold;"> Source </th>
+  </tr>
+ </thead>
+<tbody>
+  <tr>
+   <td style="text-align:left;"> Conflict Onset </td>
+   <td style="text-align:right;"> 5794 </td>
+   <td style="text-align:right;"> 0.034 </td>
+   <td style="text-align:right;"> 0.180 </td>
+   <td style="text-align:left;"> 0 or 1 </td>
+   <td style="text-align:left;"> Dichotomous variable coded 1 for country-years in which the country in question experiences a new civil conflict onset </td>
+   <td style="text-align:left;"> PRIO/UCDP Http://www.prio.no/CSCW/Datasets/Armed-Conflict/ </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Conflict in Neighbor </td>
+   <td style="text-align:right;"> 5794 </td>
+   <td style="text-align:right;"> 0.431 </td>
+   <td style="text-align:right;"> 0.495 </td>
+   <td style="text-align:left;"> 0 or 1 </td>
+   <td style="text-align:left;"> Dichotomous variable coded 1 if at least one neighbor  experienced a civil conflict in the previous period </td>
+   <td style="text-align:left;"> Buhaug &amp; Gates (2008) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Conflict at Border </td>
+   <td style="text-align:right;"> 5794 </td>
+   <td style="text-align:right;"> 0.360 </td>
+   <td style="text-align:right;"> 0.480 </td>
+   <td style="text-align:left;"> 0 or 1 </td>
+   <td style="text-align:left;"> Dichotomous variable coded 1 if a neighboring conflict abutts the country's political boundary </td>
+   <td style="text-align:left;"> Buhaug &amp; Gates (2008) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> State Capacity </td>
+   <td style="text-align:right;"> 4715 </td>
+   <td style="text-align:right;"> 0.985 </td>
+   <td style="text-align:right;"> 0.513 </td>
+   <td style="text-align:left;"> 0.007 to 6.95 </td>
+   <td style="text-align:left;"> Continuous variable measuring the Government's ability to extract resources </td>
+   <td style="text-align:left;"> Arbetman &amp; Johnson (2008) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Neighborhood GDP (ln) </td>
+   <td style="text-align:right;"> 5794 </td>
+   <td style="text-align:right;"> 8.077 </td>
+   <td style="text-align:right;"> 0.864 </td>
+   <td style="text-align:left;"> 6.25 to 10.33 </td>
+   <td style="text-align:left;"> Natural logarithm of the average income of each of the country's neighbors </td>
+   <td style="text-align:left;"> Buhaug &amp; Gates (2008) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Democracy </td>
+   <td style="text-align:right;"> 5794 </td>
+   <td style="text-align:right;"> -0.469 </td>
+   <td style="text-align:right;"> 7.503 </td>
+   <td style="text-align:left;"> -10 to 10 </td>
+   <td style="text-align:left;"> Index characterizing the country's political institutions from autocracy (-10) to democracy (10) </td>
+   <td style="text-align:left;"> "Polity Index": Gurr, Jaggers, &amp; Moore (1989) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Democracy squared </td>
+   <td style="text-align:right;"> 5794 </td>
+   <td style="text-align:right;"> 56.508 </td>
+   <td style="text-align:right;"> 31.540 </td>
+   <td style="text-align:left;"> 0 to 100 </td>
+   <td style="text-align:left;"> Democracy*Democracy </td>
+   <td style="text-align:left;"> "Polity Index": Gurr, Jaggers, &amp; Moore (1989) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> GDP per capita (ln) </td>
+   <td style="text-align:right;"> 5794 </td>
+   <td style="text-align:right;"> 8.123 </td>
+   <td style="text-align:right;"> 1.057 </td>
+   <td style="text-align:left;"> 5.64 to 10.74 </td>
+   <td style="text-align:left;"> Natural logarithm of the average income within the country </td>
+   <td style="text-align:left;"> Gleditsch (2002b) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Population size (ln) </td>
+   <td style="text-align:right;"> 5794 </td>
+   <td style="text-align:right;"> 9.028 </td>
+   <td style="text-align:right;"> 1.499 </td>
+   <td style="text-align:left;"> 5.33 to 14.06 </td>
+   <td style="text-align:left;"> Natural logarithm of the total population of the country </td>
+   <td style="text-align:left;"> Correlates of War (COW) Project: Singer, Bremer, &amp; Stuckey (1972) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Post-Cold War </td>
+   <td style="text-align:right;"> 5794 </td>
+   <td style="text-align:right;"> 0.345 </td>
+   <td style="text-align:right;"> 0.475 </td>
+   <td style="text-align:left;"> 0 or 1 </td>
+   <td style="text-align:left;"> Dichotomous variable coded 1 for the years 1990-2001 </td>
+   <td style="text-align:left;"> Coded by Author </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> Peace Years </td>
+   <td style="text-align:right;"> 5794 </td>
+   <td style="text-align:right;"> 16.136 </td>
+   <td style="text-align:right;"> 14.696 </td>
+   <td style="text-align:left;"> 0 to 55 </td>
+   <td style="text-align:left;"> Count of the number of years since 1960 or since the country last experienced a civil conflict, whichever is shortest </td>
+   <td style="text-align:left;"> Buhaug &amp; Gates (2008) </td>
+  </tr>
+</tbody>
+</table> <script type="text/x-mathjax-config">MathJax.Hub.Config({tex2jax: {inlineMath: [["$","$"]]}})</script><script async src="https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+"0","Probit1 <- glm(formula = allons3~ncivwar + neighlgdp + polity2l + polity2sq + lgdp96l + lnpop + postcoldw + peaceall, data=CrumReplication, family=binomial(link=""probit""))"
+"0",""
+"0",""
