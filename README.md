@@ -4,4 +4,4 @@ Additionally, I wrote a synopsis of the project (Crum Replication Final.docx) th
 challenges I faced along the way.
 
 **To Use:**
-Open R Studio and run the "Replication-Project.Rmd" file.
+Open R Studio and run the "Replication-Project.Rmd" file found in the R Files and Raw Data folder.
